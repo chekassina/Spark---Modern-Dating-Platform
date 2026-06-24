@@ -1,0 +1,6 @@
+{
+  "name": "Dating Web Application",
+  "description": "A Tinder-inspired dating web application featuring swiping, direct messaging, matches, profiles, and an admin console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
